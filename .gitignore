@@ -30,3 +30,11 @@ release/*.pkg
 # Ignore all JSON profiles by default; allow only the synthetic demo profile
 Profiles/*.json
 !Profiles/Demo_Profile.json
+
+# Windows Electron build & dependencies
+windows/node_modules/
+windows/dist/
+windows/dist-electron/
+windows/release/
+!windows/build/
+!windows/build/**
